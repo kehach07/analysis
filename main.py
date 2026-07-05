@@ -6,7 +6,7 @@ from collections import defaultdict
 
 app = FastAPI()
 
-EMAIL = "kehachandrakar07@gmail.com"
+EMAIL = "23f2000576@ds.study.iitm.ac.in"
 API_KEY = "ak_t385i24aq9ilh4s3cjtmbe64"
 
 # ---------------- CORS ----------------
